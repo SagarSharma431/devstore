@@ -1,6 +1,13 @@
 {
-  "theme": "babyBlush",
+  "theme": "default",
   "featured": [],
   "hidden": [],
-  "overrides": {}
+  "overrides": {
+    "devstore": {
+      "title": "devstore",
+      "description": "My DevDex configuration",
+      "demo": "",
+      "image": ""
+    }
+  }
 }
